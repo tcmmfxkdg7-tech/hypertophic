@@ -1,0 +1,34 @@
+{
+  "hash": "ba2ba8cf",
+  "configHash": "30f08bb4",
+  "lockfileHash": "eb785a02",
+  "browserHash": "96bad163",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "6259209f",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "6ef4761d",
+      "needsInterop": true
+    },
+    "recharts": {
+      "src": "../../recharts/es6/index.js",
+      "file": "recharts.js",
+      "fileHash": "846e0efe",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-ALTXS7HN": {
+      "file": "chunk-ALTXS7HN.js"
+    },
+    "chunk-2YIMICFJ": {
+      "file": "chunk-2YIMICFJ.js"
+    }
+  }
+}
